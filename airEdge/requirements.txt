@@ -1,0 +1,10 @@
+numpy
+pandas
+tensorflow
+rich
+scikit-learn
+skl2onnx
+onnx
+onnxruntime
+streamlit
+reportlab
